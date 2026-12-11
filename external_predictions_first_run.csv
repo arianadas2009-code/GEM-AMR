@@ -1,0 +1,7 @@
+Master_Observation_ID,City,Country,2class_prediction,2class_P_High_risk,3class_prediction,3class_P_Low,3class_P_Medium,3class_P_High
+GEMAMR-EXT-001,Rajkot,India,Low risk,0.4182,Low,0.3817,0.38,0.2382
+GEMAMR-EXT-002,Bengaluru,India,Low risk,0.3068,Medium,0.3415,0.3909,0.2676
+GEMAMR-EXT-003,Salford (Greater Manchester),United Kingdom,Low risk,0.0919,Low,0.7471,0.1957,0.0572
+GEMAMR-EXT-004,Chicago,United States,Low risk,0.384,Low,0.5348,0.2453,0.2199
+GEMAMR-EXT-005,Munich,Germany,Low risk,0.1957,Low,0.6519,0.2602,0.0879
+GEMAMR-EXT-006,Singapore (Central Water Catchment),Singapore,Low risk,0.4587,Low,0.4246,0.3442,0.2312

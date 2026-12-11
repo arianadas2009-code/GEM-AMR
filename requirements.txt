@@ -1,0 +1,6 @@
+# Requires Python 3.11 or newer; tested here with Python 3.13. Use a dedicated virtual environment.
+numpy==2.3.5
+pandas==2.2.3
+scikit-learn==1.8.0
+joblib==1.5.3
+matplotlib==3.11.2  # only used by amr_risk_model.py's generate_report_figures()
