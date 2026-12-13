@@ -54,7 +54,27 @@ The 15 source studies, by the ID used in the database's `Primary_Source_ID` colu
 
 The `Exact_Source_Section` column gives the table, figure or section of the study that each value came from.
 
-**Full citations to be added.** The database identifies each study only by the ID above, so the authors, title, journal and DOI for each one still need to be filled in here.
+### Citations
+
+These citations have been checked against the DOI record for each paper.
+
+**China**
+
+- **SRC-CHN-02**: Jiang L, Hu X, Xu T, Zhang H, Sheng D, Yin D (2013). Prevalence of antibiotic resistance genes and their relationship with antibiotics in the Huangpu River and the drinking water sources, Shanghai, China. *Science of The Total Environment*, 458–460, 267–272. https://doi.org/10.1016/j.scitotenv.2013.04.038
+
+**UK**
+
+- **SRC-UK-01**: Read DS, Gweon HS, Bowes MJ, Anjum MF, Crook DW, Chau KK, Shaw LP, Hubbard A, AbuOun M, Tipper HJ, Hoosdally SJ, Bailey MJ, Walker AS, Stoesser N (2024). Dissemination and persistence of antimicrobial resistance (AMR) along the wastewater-river continuum. *Water Research*, 264, 122204. https://doi.org/10.1016/j.watres.2024.122204
+- **SRC-UK-02**: Amos GCA, Gozzard E, Carter CE, Mead A, Bowes MJ, Hawkey PM, Zhang L, Singer AC, Gaze WH, Wellington EMH (2015). Validated predictive modelling of the environmental resistome. *The ISME Journal*, 9(6), 1467–1476. https://doi.org/10.1038/ismej.2014.237
+
+**Citations still to be added:** SRC-CHN-01, SRC-CHN-03, SRC-GER-01, SRC-GER-03, SRC-NEP-01, SRC-NEP-02, SRC-NEP-04, SRC-NEP-05, SRC-SIN-01, SRC-SIN-02, SRC-UK-03 and SRC-UK-04.
+
+### External data
+
+The weather, land-use, population and infrastructure predictors were derived from public datasets, not from the source studies:
+
+- **Weather** (air temperature, sampling-day and previous 7-day precipitation, wind): ERA5-Land reanalysis, retrieved through the [Open-Meteo Historical Weather API](https://open-meteo.com/en/docs/historical-weather-api). Copernicus Climate Change Service (2019). *ERA5-Land hourly data from 1950 to present.* Copernicus Climate Change Service (C3S) Climate Data Store. https://doi.org/10.24381/cds.e2161bac
+- **Population, land use, hydrology and infrastructure** (population density, built-up land, river basins, hospital counts, distance to wastewater treatment plants): the [Global Human Settlement Layer](https://ghsl.jrc.ec.europa.eu/) (GHSL R2023A, European Commission Joint Research Centre), Copernicus Global Land Cover (CGLS-LC100, 100 m), [HydroSHEDS / HydroBASINS](https://www.hydrosheds.org/), and hospital locations from [OpenStreetMap](https://www.openstreetmap.org/).
 
 ## Method
 
@@ -190,4 +210,4 @@ Code was developed with assistance from Claude Code (AI). Study design, data com
 
 ## License
 
-Released under the [MIT License](LICENSE). The published studies listed in [Data sources](#data-sources) remain under their own terms. Cite the original studies when using values taken from them.
+Released under the [MIT License](LICENSE). The published studies and external datasets listed in [Data sources](#data-sources) remain under their own terms. Cite the original sources when using values taken from them.
